@@ -1,5 +1,5 @@
 # EX No.5.1.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
+## DATE: 11-11-2026
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -83,7 +83,8 @@ To create orthographic view of given 3D model
 15. Click finish sketch.
 16. Select the Extrude tool, change the operation to cut and select the rectangle, give extrude distance as 3mm and press  enter.
 
- <img width="410" height="513" alt="Screenshot (38)" src="https://github.com/user-attachments/assets/6a3f5be7-4742-4e37-8931-b0404e0e51cf" />
+<img width="454" height="806" alt="Screenshot      (82)" src="https://github.com/user-attachments/assets/25d635cc-4b45-429e-8e33-9014edfd8160" />
+
 
 ### Step-9:  Create the Central Circular Openings 
 1. Select the top face of the central circular portion and create a new sketch.
